@@ -29,6 +29,9 @@ dtparam=xohms=100\
 dtparam=debug=4\
 gpu_mem=64
 
+### For better readability you can change the font:
+add `fbcon=font:VGA8x8` at the end of the line in /boot/cmdline.txt
+
 # TODO:
 *  **Touch**
 *  **Keyboard**
