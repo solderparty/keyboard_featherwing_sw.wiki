@@ -35,9 +35,11 @@ add `fbcon=font:VGA8x8` at the end of the line in /boot/cmdline.txt
 # TODO:
 *  **Touch**
 *  **Keyboard**
-*  **Joystick**
+   *  **Joystick**
+   *  **GPIO Expander**
 *  **NeoPixel**
 *  **ALS-Sensor**
+*  **microSD**
 
 
 
