@@ -50,7 +50,7 @@ I2C Adress: 0x1F
 ```
 ## Kernel-Driver:
 Arturo182 created a [Kernel-Driver](https://github.com/arturo182/bbq10pmod_module) for the standalone Q10 board. It's for an old Kernel and needs to be adapted for the Keyboard_Featherwing. 
-Be aware that the GPIOS are wired differently than for the Keyboard_Featherwing and the in *.dts file needs to be adapted to work with the current Kernel.
+Be aware that the INT is wired differently than for the Keyboard_Featherwing and the in *.dts file needs to be adapted to work with the current Kernel.
 
 
 
