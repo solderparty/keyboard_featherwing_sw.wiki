@@ -32,8 +32,8 @@ gpu_mem=64
 ### For better readability you can change the font:
 add `fbcon=font:VGA8x8` at the end of the line in /boot/cmdline.txt
 ***
-# Keyboard
-**Work in Progress**
+# Keyboard (Work in Progress)
+
 ## Hardware:
 The Keyboard is connected to a SAMD20 Co-Processor which is wired via I2C to the Pi.
 For detailed information have a look at [BBQ10](https://github.com/solderparty/bbq10kbd_i2c_sw)
