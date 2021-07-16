@@ -31,6 +31,33 @@ gpu_mem=64
  ```
 ### For better readability you can change the font:
 add `fbcon=font:VGA8x8` at the end of the line in /boot/cmdline.txt
+
+If you have done everything correctly, instead of a white screen all the time, after the boot has finished loading the kernel you should see a black screen on the TfT. This is good news and means the RasPi is communicating with the TfT over the SPI interface. Also you may see a boot loading screen on the TfT itself.
+
+### Mirror HDMI to SPI
+
+Now we need to install cmake to compile fbcp and fbcp to allow HDMI mirroring to the SPI interface.
+
+So: `sudo apt-get install cmake`
+
+Once that is done: 
+```sudo git clone https://github.com/tasanakorn/rpi-fbcp.git
+mkdir build
+cd build
+cmake /home/pi/rpi-fbcp (or wherever you downloaded the rpi-fbcp file to)
+make
+sudo install fbcp /usr/local/bin/fbcp
+```
+Once that is done if you type "fbcp &" the TfT should mirror your desktop.
+
+To make it run on boot modify the rc.local file by: sudo nano /etc/rc.local. You can delete the unnecessary "if" command and add "fbcp &" in place. Leave the exit 0 at the bottom.
+
+After all the steps have been completed your TfT display should be up and running and automatically start after boot. You can change the display sizes in /boot/config.txt or uncomment the overscan if you have black borders.
+
+### Optional if Raspbian-Light:
+sudo apt-get install --no-install-recommends xserver-xorg
+
+
 ***
 # Keyboard (Work in Progress)
 
