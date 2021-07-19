@@ -59,7 +59,7 @@ sudo apt-get install --no-install-recommends xserver-xorg
 
 
 ***
-# Keyboard (In Progress(Symbols and Capitals not working))
+# Keyboard 
 
 ## Hardware:
 The Keyboard is connected to a SAMD20 Co-Processor which is wired via I2C to the Pi.
@@ -85,7 +85,36 @@ Follow my Fork to install the Keyboard-Driver:
 You can set the Brightness with sysfs like this (0 = off and 255 = Max brightness):
 `sudo bash -c "echo 255 >  /sys/class/backlight/bbq10pmod/brightness"`
 
-#NeoPixel:
+### Map Shift & Alt
+
+```sudo nano /etc/udev/hwdb.d/90-bbq10.hwdb ```
+
+with content:
+```
+evdev:input:b0018v0001p0001e0001*
+ KEYBOARD_KEY_1a=leftalt
+ KEYBOARD_KEY_1b=leftshift
+ KEYBOARD_KEY_1c=rightshift
+```
+
+```sudo systemd-hwdb update ```
+
+and reload udev
+
+```sudo udevadm trigger```
+
+The Keys should work now. We have to edit:/
+
+```sudo nano /usr/lib/systemd/system/systemd-hwdb-update.service```
+and uncommend the line like:
+
+```#ConditionNeedsUpdate=/etc```
+
+reboot with
+```sudo reboot```
+
+***
+# NeoPixel:
  Connected to GPIO18 
 
 ***
