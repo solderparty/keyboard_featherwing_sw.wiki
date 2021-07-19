@@ -59,7 +59,7 @@ sudo apt-get install --no-install-recommends xserver-xorg
 
 
 ***
-# Keyboard
+# Keyboard (In Progress)
 
 ## Hardware:
 The Keyboard is connected to a SAMD20 Co-Processor which is wired via I2C to the Pi.
@@ -84,10 +84,14 @@ Follow my Fork to install the Keyboard-Driver:
 ### Control Brightness:
 You can set the Brightness with sysfs like this (0 = off and 255 = Max brightness):
 `sudo bash -c "echo 255 >  /sys/class/backlight/bbq10pmod/brightness"`
+
+#NeoPixel:
+ Connected to GPIO18 
+
 ***
 # TODO:
 - [ ] **Touch**
-- [X] **Keyboard**
+- [ ] **Keyboard**
    *  **Joystick**
    *  **GPIO Expander**
 - [ ]  **NeoPixel**
