@@ -93,9 +93,15 @@ You can set the Brightness with sysfs like this (0 = off and 255 = Max brightnes
 with content:
 ```
 evdev:input:b0018v0001p0001e0001*
- KEYBOARD_KEY_1a=leftalt
- KEYBOARD_KEY_1b=leftshift
- KEYBOARD_KEY_1c=rightshift
+ KEYBOARD_KEY_1a=leftalt             #alt
+ KEYBOARD_KEY_1b=leftshift           #lshift
+ KEYBOARD_KEY_1c=rightshift          #rshift
+ KEYBOARD_KEY_1d=rightalt            #sym
+#Extra-Buttons left to right
+ KEYBOARD_KEY_06=tab
+ KEYBOARD_KEY_11=lwin
+ KEYBOARD_KEY_07=www
+ KEYBOARD_KEY_12=f23
 ```
 
 ```sudo systemd-hwdb update ```
