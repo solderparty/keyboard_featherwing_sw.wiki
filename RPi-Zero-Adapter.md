@@ -87,6 +87,7 @@ You can set the Brightness with sysfs like this (0 = off and 255 = Max brightnes
 
 ### Map Shift & Alt
 [Map scancodes to keycodes](https://wiki.archlinux.org/title/Map_scancodes_to_keycodes)
+
 ```sudo nano /etc/udev/hwdb.d/90-bbq10.hwdb ```
 
 with content:
