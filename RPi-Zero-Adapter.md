@@ -59,7 +59,7 @@ sudo apt-get install --no-install-recommends xserver-xorg
 
 
 ***
-# Keyboard (In Progress)
+# Keyboard (In Progress(Symbols and Capitals not working))
 
 ## Hardware:
 The Keyboard is connected to a SAMD20 Co-Processor which is wired via I2C to the Pi.
