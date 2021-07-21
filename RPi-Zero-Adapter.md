@@ -122,9 +122,18 @@ reboot with
 
 ***
 # NeoPixel:
- Connected to GPIO18 
+ Connected to `GPIO18`
 
+ There is also a Kernel-Driver for it by [bcoppins](https://github.com/bcoppens/pwm-bcm2708)
+
+ **Not tested yet**
 ***
+# ALS-Sensor
+ The Pi-Zero Adapter has an ADS1115IDGS Chip  to convert the Analog Input Values for the Pi. The chip is connected via I2C. There is a [Kernel-Driver](https://www.kernel.org/doc/Documentation/devicetree/bindings/hwmon/ads1015.txt) for the ADS1015 which should also work for the ADS1115.
+ 
+**Not tested yet**
+***
+
 # TODO:
 - [ ] **Touch**
 - [ ] **Keyboard**
